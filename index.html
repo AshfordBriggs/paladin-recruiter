@@ -42,8 +42,9 @@
                 <li><a href="#production">It's Running</a></li>
                 <li><a href="#notes">Notes</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#contact" class="btn-primary">Request a Demo</a></li>
+                <li><a href="#contact">Request a Demo</a></li>
             </ul>
+            <a href="#buy" class="btn-primary nav-buy" aria-label="Buy Paladin"><span>Buy<span class="nav-buy-name"> Paladin</span></span></a>
             <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
                 <span></span>
                 <span></span>
@@ -63,8 +64,8 @@
                 <h1 class="hero-title"><span class="hero-line">Great recruiters have always relied on <em>instinct.</em></span> <span class="hero-line accent">Now instinct gets an information advantage.</span></h1>
                 <p class="hero-subtitle">Paladin puts that intelligence behind you on live calls: a brief before you dial, the follow-up worth asking, a flag when the story on the phone drifts from the resume on file. The AI thinks at full power. You do what it never could: actually be there.</p>
                 <div class="hero-cta">
-                    <a href="#contact" class="btn-primary btn-large">Request a Demo <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-                    <a href="#process" class="btn-secondary btn-large">See How It Works</a>
+                    <a href="#buy" class="btn-primary btn-large">Buy Paladin <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a href="#contact" class="btn-secondary btn-large">Request a Demo</a>
                 </div>
                 <p class="hero-product-line">An <a href="https://www.ashfordbriggs.com"><strong>Ashford &amp; Briggs</strong></a> product</p>
             </div>
@@ -247,6 +248,83 @@
         </div>
     </section>
 
+    <!-- Buy: an order request, not a checkout. A person sends the agreement and invoice. -->
+    <section id="buy" class="buy">
+        <div class="container">
+            <header class="section-header">
+                <h2>Buy Paladin</h2>
+                <p>Tell us how many recruiters you want on it. You don't pay anything on this page.</p>
+            </header>
+
+            <div class="contact-content">
+                <form class="contact-form" id="buyForm" action="https://formsubmit.co/inquiries@ashfordbriggs.com" method="POST">
+                    <input type="hidden" name="_subject" value="Paladin Recruiter - New BUY Request">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://paladinrecruiter.com/?submitted=buy#buy">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <input type="hidden" name="request" value="Buy Paladin">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="buy-name">Full Name</label>
+                            <input type="text" id="buy-name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="buy-company">Company</label>
+                            <input type="text" id="buy-company" name="company" autocomplete="organization" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="buy-email">Work Email</label>
+                            <input type="email" id="buy-email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="buy-phone">Phone Number</label>
+                            <input type="tel" id="buy-phone" name="phone" autocomplete="tel" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="buy-recruiters">Number of recruiters</label>
+                            <input type="number" id="buy-recruiters" name="recruiters" min="1" step="1" inputmode="numeric" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="buy-billing">Billing</label>
+                            <select id="buy-billing" name="billing" required>
+                                <option value="">Select an option</option>
+                                <option value="monthly">Monthly</option>
+                                <option value="annual">Annual, paid up front</option>
+                                <option value="undecided">Not sure yet</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="buy-notes">Anything we should know? (optional)</label>
+                        <textarea id="buy-notes" name="message" rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-large">Send Order Request <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>What happens next</h3>
+                        <ol class="buy-steps">
+                            <li>We contact you to confirm the details and your price.</li>
+                            <li>You get the agreement and an invoice.</li>
+                            <li>We set up your accounts and business numbers.</li>
+                        </ol>
+                        <p class="buy-demo">Want to see it on a live call first? <a href="#contact">Request a demo</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Field notes -->
     <section id="notes" class="notes">
         <div class="container">
@@ -403,6 +481,7 @@
                         <li><a href="#features">Features</a></li>
                         <li><a href="#process">How It Works</a></li>
                         <li><a href="notes.html">Field Notes</a></li>
+                        <li><a href="#buy">Buy Paladin</a></li>
                         <li><a href="#contact">Request a Demo</a></li>
                     </ul>
                 </div>
