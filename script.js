@@ -53,7 +53,7 @@
 
             const target = document.querySelector(href);
             if (target) {
-                const headerOffset = 80;
+                const headerOffset = 72;
                 const elementPosition = target.getBoundingClientRect().top;
                 const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 
@@ -65,51 +65,49 @@
         });
     });
 
-    // Show success message if redirected back after form submission
+    // Both forms post to the mail relay, which sends the visitor back here
+    // with ?submitted=true (demo) or ?submitted=buy.
     const contactForm = document.getElementById('contactForm');
-    const params = new URLSearchParams(window.location.search);
+    const buyForm = document.getElementById('buyForm');
+    const submitted = new URLSearchParams(window.location.search).get('submitted');
 
-    if (params.get('submitted') === 'true' && contactForm) {
-        const successDiv = document.createElement('div');
-        successDiv.className = 'form-success-message';
-        successDiv.innerHTML = '<h3>We\'ve received your request!</h3><p>An agent will reach out to you shortly.</p>';
-        successDiv.style.cssText = 'padding: 2rem; margin-bottom: 2rem; border-radius: 8px; background-color: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; text-align: center;';
-        successDiv.querySelector('h3').style.cssText = 'margin: 0 0 0.5rem 0; font-size: 1.25rem;';
-        successDiv.querySelector('p').style.cssText = 'margin: 0; font-size: 1rem;';
-        contactForm.parentNode.insertBefore(successDiv, contactForm);
-        contactForm.style.display = 'none';
+    function showReceived(form, section, title, text) {
+        const box = document.createElement('div');
+        box.className = 'form-success-message';
+        box.setAttribute('role', 'status');
+        box.innerHTML = '<h3>' + title + '</h3><p>' + text + '</p>';
+        box.style.cssText = 'padding: 2rem; margin-bottom: 2rem; border-radius: 8px; background-color: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; text-align: center;';
+        box.querySelector('h3').style.cssText = 'margin: 0 0 0.5rem 0; font-size: 1.25rem;';
+        box.querySelector('p').style.cssText = 'margin: 0; font-size: 1rem;';
+        form.parentNode.insertBefore(box, form);
+        form.style.display = 'none';
 
         // Clean up the URL
-        window.history.replaceState({}, '', window.location.pathname + '#contact');
+        window.history.replaceState({}, '', window.location.pathname + '#' + section);
+    }
+
+    if (submitted === 'true' && contactForm) {
+        showReceived(contactForm, 'contact', 'We\'ve received your request!', 'An agent will reach out to you shortly.');
+    } else if (submitted === 'buy' && buyForm) {
+        showReceived(buyForm, 'buy', 'We\'ve received your order request.', 'We\'ll contact you to confirm the details and your price.');
     }
 
     // Form validation enhancement
-    const formInputs = contactForm?.querySelectorAll('input, select, textarea');
-
-    if (formInputs) {
-        formInputs.forEach(input => {
-            // Add real-time validation feedback
-            input.addEventListener('blur', function() {
-                if (this.hasAttribute('required') && !this.value.trim()) {
-                    this.style.borderColor = '#ef4444';
-                } else if (this.type === 'email' && this.value) {
-                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                    if (!emailRegex.test(this.value)) {
-                        this.style.borderColor = '#ef4444';
-                    } else {
-                        this.style.borderColor = '#6ee7b7';
-                    }
-                } else if (this.value) {
-                    this.style.borderColor = '#6ee7b7';
-                }
-            });
-
-            // Reset border color on focus
-            input.addEventListener('focus', function() {
-                this.style.borderColor = '#2563eb';
-            });
+    document.querySelectorAll('.contact-form input, .contact-form select, .contact-form textarea').forEach(input => {
+        // Add real-time validation feedback
+        input.addEventListener('blur', function() {
+            if (this.hasAttribute('required') && !this.value.trim()) {
+                this.style.borderColor = '#ef4444';
+            } else if (this.value) {
+                this.style.borderColor = this.checkValidity() ? '#6ee7b7' : '#ef4444';
+            }
         });
-    }
+
+        // Reset border color on focus
+        input.addEventListener('focus', function() {
+            this.style.borderColor = '#2563eb';
+        });
+    });
 
     // Keyboard accessibility - trap focus in mobile menu when open
     if (navMenu && mobileMenuToggle) {
