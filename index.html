@@ -251,52 +251,43 @@
     <!-- Buy: an order request, not a checkout. A person sends the agreement and invoice. -->
     <section id="buy" class="buy">
         <div class="container">
-            <header class="section-header">
-                <h2>Buy Paladin</h2>
-                <p>Tell us how many recruiters you want on it. You don't pay anything on this page.</p>
-            </header>
+            <div class="buy-card">
+                <header class="buy-head">
+                    <h2>Buy Paladin</h2>
+                    <p>Tell us how many recruiters you want on it. You don't pay anything on this page.</p>
+                </header>
 
-            <div class="contact-content">
-                <form class="contact-form" id="buyForm" action="https://formsubmit.co/inquiries@ashfordbriggs.com" method="POST">
+                <form class="buy-form" id="buyForm" action="https://formsubmit.co/inquiries@ashfordbriggs.com" method="POST">
                     <input type="hidden" name="_subject" value="Paladin Recruiter - New BUY Request">
                     <input type="hidden" name="_captcha" value="false">
                     <input type="hidden" name="_next" value="https://paladinrecruiter.com/?submitted=buy#buy">
                     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <input type="hidden" name="request" value="Buy Paladin">
 
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="buy-email">Work Email</label>
-                            <input type="email" id="buy-email" name="email" autocomplete="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="buy-phone">Phone Number</label>
-                            <input type="tel" id="buy-phone" name="phone" autocomplete="tel" required>
-                        </div>
+                    <div class="form-group">
+                        <label for="buy-email">Work email</label>
+                        <input type="email" id="buy-email" name="email" autocomplete="email" placeholder="you@yourfirm.com" required>
                     </div>
-
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="buy-recruiters">Number of recruiters</label>
-                            <input type="number" id="buy-recruiters" name="recruiters" min="1" step="1" inputmode="numeric" required>
-                        </div>
+                    <div class="form-group">
+                        <label for="buy-phone">Phone number</label>
+                        <input type="tel" id="buy-phone" name="phone" autocomplete="tel" placeholder="(555) 555-0100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buy-recruiters">Number of recruiters</label>
+                        <input type="number" id="buy-recruiters" name="recruiters" min="1" step="1" inputmode="numeric" placeholder="5" required>
                     </div>
 
                     <button type="submit" class="btn-primary btn-large">Send Order Request <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <p class="buy-fine">We'll use these details to contact you about your order. <a href="https://www.ashfordbriggs.com/privacy.html">Privacy Policy</a></p>
                 </form>
-
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <h3>What happens next</h3>
-                        <ol class="buy-steps">
-                            <li>We contact you to confirm the details and your price.</li>
-                            <li>You get the agreement and an invoice.</li>
-                            <li>We set up your accounts and business numbers.</li>
-                        </ol>
-                        <p class="buy-demo">Want to see it on a live call first? <a href="#contact">Request a demo</a></p>
-                    </div>
-                </div>
             </div>
+
+            <ol class="buy-steps">
+                <li><span class="buy-step-num">01</span>We contact you to confirm the details and your price.</li>
+                <li><span class="buy-step-num">02</span>You get the agreement and an invoice.</li>
+                <li><span class="buy-step-num">03</span>We set up your accounts and business numbers.</li>
+            </ol>
+            <p class="buy-demo">Want to see it on a live call first? <a href="#contact">Request a demo</a></p>
         </div>
     </section>
 
