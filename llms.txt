@@ -1,0 +1,37 @@
+# Paladin Recruiter
+
+> Paladin is a real-time advisor for live recruiting phone calls, built by Ashford & Briggs for recruiters and staffing firms. While the recruiter talks to a candidate, Paladin shows a live transcript, suggested follow-up questions, plain definitions of technical terms, and flags where what the candidate says differs from the resume, LinkedIn profile or job description. After the call it writes the summary and files it to the candidate's record.
+
+Key facts:
+
+- Paladin advises the recruiter only. It never speaks to the candidate, and the candidate never hears it.
+- The recruiter uses their own cell phone. Paladin calls the recruiter, then connects the candidate, who sees a Paladin-issued business number. There is no desk phone or softphone to install.
+- Paladin runs its own phone system, so each side of the call is transcribed separately.
+- Before a call, Paladin builds a brief from the job description, the resume and the LinkedIn profile: a profile summary, gaps to ask about, and questions to ask.
+- Paladin is in use on real recruiting calls today.
+- To buy, a firm sends an order request (work email, phone number, number of recruiters). No payment is taken on the website. A person replies to confirm the details and the price, then sends the agreement and an invoice.
+- Pricing is not published. It is confirmed with each firm.
+- Contact: inquiries@ashfordbriggs.com
+
+## Buy or see a demo
+
+- [Buy Paladin](https://paladinrecruiter.com/#buy): the order request form.
+- [Request a demo](https://paladinrecruiter.com/#contact): thirty minutes on a live call, on real phone lines.
+
+## Product
+
+- [Home](https://paladinrecruiter.com/): what Paladin does on a call, from the brief to the filed summary.
+- [Features](https://paladinrecruiter.com/#features): pre-call dossier, live transcript, dynamic prompts, instant context, trust flags, the record.
+- [How it works](https://paladinrecruiter.com/#process): one call from start to finish, in five steps.
+- [Field notes](https://paladinrecruiter.com/notes): short notes from the founder on building Paladin and running real calls through it.
+
+## Help for users
+
+- [Paladin Recruiter Help](https://paladinrecruiter.com/docs/): how to set up an account, add jobs and candidates, call a candidate, and use the call screen.
+- [Help, abridged for language models](https://paladinrecruiter.com/docs/llms-small.txt)
+- [Help, complete for language models](https://paladinrecruiter.com/docs/llms-full.txt)
+
+## Company
+
+- [Ashford & Briggs](https://www.ashfordbriggs.com): the company that builds Paladin.
+- [Privacy policy](https://www.ashfordbriggs.com/privacy.html)
