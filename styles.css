@@ -677,6 +677,10 @@ a:hover { opacity: 0.85; }
     background: #fff;
 }
 
+/* Texting consent under a phone field. Carriers review this wording. */
+.sms-consent { font-size: 0.82rem; line-height: 1.5; color: var(--paper-dim); margin: 0.2rem 0 0; }
+.sms-consent a { text-decoration: underline; }
+
 .contact-card {
     background: var(--paper);
     border: 1px solid var(--paper-line);

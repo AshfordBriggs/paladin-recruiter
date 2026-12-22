@@ -96,7 +96,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css?v=20261218b">
+    <link rel="stylesheet" href="styles.css?v=20261221">
 </head>
 <body>
     <!-- Header -->
@@ -343,7 +343,8 @@
                     </div>
                     <div class="form-group">
                         <label for="buy-phone">Phone number</label>
-                        <input type="tel" id="buy-phone" name="phone" autocomplete="tel" placeholder="(555) 555-0100" required>
+                        <input type="tel" id="buy-phone" name="phone" autocomplete="tel" placeholder="(555) 555-0100" required aria-describedby="buy-phone-consent">
+                        <p class="sms-consent" id="buy-phone-consent">By giving your mobile number you agree to receive text messages from Ashford and Briggs about your Paladin Recruiter demonstration. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. <a href="https://ashfordbriggs.com/privacy.html">Privacy Policy</a> and <a href="https://ashfordbriggs.com/terms">Terms</a>.</p>
                     </div>
                     <div class="form-group">
                         <label for="buy-recruiters">Number of recruiters</label>
@@ -465,7 +466,8 @@
                         </div>
                         <div class="form-group">
                             <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone">
+                            <input type="tel" id="phone" name="phone" aria-describedby="phone-consent">
+                            <p class="sms-consent" id="phone-consent">By giving your mobile number you agree to receive text messages from Ashford and Briggs about your Paladin Recruiter demonstration. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. <a href="https://ashfordbriggs.com/privacy.html">Privacy Policy</a> and <a href="https://ashfordbriggs.com/terms">Terms</a>.</p>
                         </div>
                     </div>
 
